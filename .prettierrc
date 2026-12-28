@@ -2,7 +2,7 @@
     "semi": true,
     "tabWidth": 4,
     "trailingComma": "all",
-    "printWidth": 400,
+    "printWidth": 500,
     "overrides": [
         {
             "files": "*.js",
